@@ -78,7 +78,7 @@ Jeg brukte **VMware Workstation Pro** og åpnet **Virtual Network Editor**. Jeg 
 | SERVER01 | Domenekontroller og DNS-server | AD DS, DNS, brukere, grupper, fildeling og Group Policy |
 | CLIENT01 | Domenetilknyttet klient | Pålogging, filtilgang og testing av GPO |
 
-Jeg planla én forest og ett domene: **`fjordtek49.test`**. Dette var tilstrekkelig for en liten bedrift i et testmiljø.
+Jeg planla en forest og ett domene: **`fjordtek49.test`**. Dette var tilstrekkelig for en liten bedrift i et testmiljø.
 
 **Resultat Sjekkpunkt 0:** Nettverket og adressene var planlagt, og VMnet2 ble opprettet og kontrollert.
 
@@ -89,8 +89,6 @@ Jeg planla én forest og ett domene: **`fjordtek49.test`**. Dette var tilstrekke
 Jeg opprettet den virtuelle maskinen **U49-SERVER01** i VMware. Jeg valgte Windows Server 2025 Standard Evaluation med **Desktop Experience**, slik at jeg kunne bruke både grafiske administrasjonsverktøy og PowerShell.
 
 Jeg brukte en virtuell disk på omtrent 80 GB, NVMe og VMnet2 som nettverk. Etter installasjonen logget jeg inn og åpnet Server Manager.
-
-**Hvorfor Desktop Experience?** Jeg var i en læringssituasjon og ønsket å se hvordan Server Manager, Active Directory Users and Computers og Group Policy Management fungerer. PowerShell ble brukt til å kontrollere konfigurasjonen.
 
 ![Server Manager etter Windows Server-installasjonen](docs/bilder/side-04-bilde-01.png)
 
